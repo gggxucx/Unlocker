@@ -1,2 +1,2 @@
-400
+300
 https://github.com/gggxucx/Unlocker/releases/download/v3.0/Unlocker_3.0.exe
