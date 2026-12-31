@@ -1,2 +1,2 @@
 400
-https://github.com/gggxucx/Unlocker/releases/download/v3.0/Unlocker_3.0.exe
+https://raw.githubusercontent.com/gggxucx/Unlocker/main/Unlocker_V1.0.exe
